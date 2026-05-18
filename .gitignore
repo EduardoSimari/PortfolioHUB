@@ -1,0 +1,31 @@
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Visual Studio / .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.userprefs
+*.swp
+
+# Pacotes
+packages/
+*.nupkg
+
+# Build
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# Logs
+*.log
+
+# IDEs
+.idea/
+.vscode/
+*.sln.docstates
